@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Untukmu, MY LOVE ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(120deg, #ffd6e0, #ffe6f0);
+      background-size: 200% 200%;
+      animation: bgMove 8s infinite alternate;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow: hidden;
+      position: relative;
+      overflow-y: auto;
+    }
+
+    @keyframes bgMove {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 100% 50%; }
+    }
+
+    .container {
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 800px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 20px rgba(255, 105, 180, 0.3);
+      overflow-y: auto;
+      max-height: 80vh;
+    }
+
+    h1 {
+      color: #000000;
+      font-size: 2em;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .typewriter {
+      font-family: 'Dancing Script', cursive;
+      color: #000000;
+      font-size: 1.2em;
+      line-height: 1.8;
+      white-space: pre-wrap;
+      overflow: hidden;
+      border-right: 2px solid #fff;
+      animation: blink 1s step-end infinite;
+    }
+
+    @keyframes blink {
+      50% { border-color: transparent; }
+    }
+
+    .heart {
+      width: 15px;
+      height: 15px;
+      position: absolute;
+      background: pink;
+      transform: rotate(45deg);
+      animation: floatUp 6s linear infinite;
+    }
+
+    .heart:before, .heart:after {
+      content: "";
+      width: 15px;
+      height: 15px;
+      position: absolute;
+      background: pink;
+      border-radius: 50%;
+    }
+
+    .heart:before {
+      top: -7.5px;
+      left: 0;
+    }
+
+    .heart:after {
+      left: -7.5px;
+      top: 0;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(100vh) rotate(45deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-10vh) rotate(45deg);
+        opacity: 0;
+      }
+    }
+
+    /* Transisi Halaman */
+    #page-transition {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: rgba(255, 192, 203, 0.6);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.5s ease;
+    }
+
+    #page-transition.show {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .transition-heart {
+      font-size: 120px;
+      color: hotpink;
+      animation: bounce 1s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+
+    /* Tombol musik */
+    .music-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #ff69b4;
+      border: none;
+      color: white;
+      padding: 10px 15px;
+      font-size: 16px;
+      border-radius: 30px;
+      cursor: pointer;
+      box-shadow: 0 0 10px rgba(255, 105, 180, 0.5);
+      transition: background-color 0.3s;
+    }
+
+    .music-btn:hover {
+      background-color: #ff85c1;
+    }
+
+    /* Menyesuaikan ukuran teks untuk perangkat kecil */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.6em;
+      }
+
+      .typewriter {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Transisi Love -->
+  <div id="page-transition">
+    <div class="transition-heart">❤️</div>
+  </div>
+
+  <!-- Audio -->
+  <audio id="music" autoplay loop>
+    <source src="music/lagu-ucapan.m4a" type="audio/mpeg">
+    Browser kamu tidak mendukung audio 😢
+  </audio>
+
+  <!-- Kontainer isi -->
+  <div class="ucapan-container">
+    <h1>Untuk Yuniar Eka Putri yang paling akuu sayangggg 💖</h1>
+    <div class="typewriter" id="typewriterText"></div>
+  </div>
+
+  <!-- Tombol kontrol musik -->
+  <button class="music-btn" onclick="toggleMusic()">ini juga ada lagunyaa lohh</button>
+
+  <!-- Script -->
+  <script>
+    const text = `
+Hi My Beloved...
+
+dibilang sayangg? aku sayangg bangettt sama kamuu bahkan diri aku sendiri.
+
+aku suka semua tentang kamu, aku suka kalo kamu marahin akuu‚
+aku juga suka kalo dapett notif dari kamu,
+notif kamu adalah hal yg paling indah aku tunggu pokoknya aku suka semuanya tentang kamu,
+kamu gak perlu takut aku menghilang dari kamu.
+
+karena aku gak bakal ninggalin kamu di keadaan apapun, kamu adalah orang yg selalu aku pikirin sebelum tidurr sampe bangun tidur,
+hmmm gak ngerti lagi deh cara bilangnya, cuma ini lah aku
+
+aku gak bilang kalo aku yg terbaik, cuman aku bakal berusaha untuk jadii yg terbaik buat kamu,
+kamu butuh tempat cerita? 
+sini cerita ke aku kalo kamu lebih milih memendem semuanya justru aku ngerasa gagal ada aku
+
+aku bakal nemenin kamu walaupun kamu lagi di posisi terendah dalam hidup kamu aku gak peduli 
+walaupun diri aku sebenarnya mungkin banyak hal yg aku pikir. 
+
+yg pasti aku mau nemenin kamu disaat kamu lagi gak baik baik aja aku sayang sama kamu, aku cinta sama kamu bu,
+maaf kalo aku sering marah sama kamu,
+maaf aku suka ngerepotin kamu, maaf kalo aku sering overthinking, 
+aku over juga karena sayang sama kamu, 
+kalo aku gak sayang sama kamu aku gak mungkin aku berusaha perjuangin kamu bu.
+
+kalo ada masalah selesaiin masalah nya bukan hubungan nya. apapun masalahnya kita selesaiin baik-baik 
+u never know how much love u and i really lucky for having you🤍💐💐
+
+LOVEE YOUU SAYAAANG.💖
+`;
+    let i = 0;
+    const speed = 50;
+    function typeWriter() {
+      if (i < text.length) {
+        document.getElementById("typewriterText").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeWriter, speed);
+      }
+    }
+    typeWriter();
+
+    // Hati mengambang
+    setInterval(() => {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 6000);
+    }, 300);
+
+    // Kontrol musik
+    const music = document.getElementById("music");
+    const musicBtn = document.querySelector(".music-btn");
+
+    function toggleMusic() {
+      if (music.paused) {
+        music.play();
+        musicBtn.innerHTML = "pause";
+      } else {
+        music.pause();
+        musicBtn.innerHTML = "play";
+      }
+    }
+
+    // Transisi halaman
+    const links = document.querySelectorAll("a");
+    const transition = document.getElementById("page-transition");
+
+    links.forEach(link => {
+      link.addEventListener("click", function(e) {
+        e.preventDefault();
+        const href = this.getAttribute("href");
+        transition.classList.add("show");
+        setTimeout(() => {
+          window.location.href = href;
+        }, 800); // durasi animasi
+      });
+    });
+  </script>
+
+</body>
+</html>
